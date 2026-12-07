@@ -15,4 +15,9 @@ This project demonstrates input and output (I/O) control using **two Arduino boa
 ## Repository Contents
 - Circuit screenshots and simulation captures of the two-Arduino and LED light setup
 - Project documentation and report reference for MCT 423
- 
+ ## Circuit Pictures
+![Circuit 1](1796635968961.png)
+![Circuit 2](1796635978631.png)
+![Circuit 3](1796635987845.png)
+![Circuit 4](1796635999103.png)
+
